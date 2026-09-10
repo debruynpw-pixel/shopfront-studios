@@ -1,106 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Page not found — Lumework</title>
-<meta name="description" content="That page doesn't exist. Here's the way back to Lumework — web design for South African small businesses and trades.">
-<meta name="robots" content="noindex, follow">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%238b5cf6'/><stop offset='1' stop-color='%236d28d9'/></linearGradient></defs><rect width='64' height='64' rx='17' fill='url(%23g)'/><path d='M20 16h11v22h13v10H20z' fill='%23b6f542'/></svg>">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0b0b12">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Lumework</title>
+<meta name="description" content="That page doesn't exist. Here's the way back to the useful parts of the Lumework site.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#061420">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/_shared.css">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0b0b12;--ink:#fff;--muted:#a9a9bd;--violet:#8b5cf6;--violet-lt:#a78bfa;--lime:#b6f542;--line:#22223a}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,sans-serif;
-     min-height:100vh;display:flex;flex-direction:column;line-height:1.6}
-a{color:inherit}
-.glow{position:fixed;width:680px;height:680px;border-radius:50%;pointer-events:none;z-index:0;
-      background:radial-gradient(circle,rgba(139,92,246,.30) 0%,rgba(139,92,246,0) 70%);
-      top:-300px;right:-220px}
-.glow2{position:fixed;width:460px;height:460px;border-radius:50%;pointer-events:none;z-index:0;
-       background:radial-gradient(circle,rgba(182,245,66,.10) 0%,rgba(182,245,66,0) 70%);
-       bottom:-240px;left:-160px}
-header{position:relative;z-index:2;padding:22px 24px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;max-width:1100px;margin:0 auto}
-.brand svg{width:36px;height:36px;border-radius:10px}
-.brand span{font-family:'Sora',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em}
-main{position:relative;z-index:2;flex:1;display:flex;align-items:center;justify-content:center;padding:64px 24px}
-.wrap{max-width:680px;width:100%}
-.code{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(4.5rem,16vw,8rem);line-height:.9;
-      letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px var(--violet);
-      background:linear-gradient(180deg,rgba(139,92,246,.22),rgba(139,92,246,0));-webkit-background-clip:text;background-clip:text}
-h1{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(1.7rem,4.5vw,2.6rem);
-   letter-spacing:-.025em;margin:18px 0 12px;line-height:1.15}
-h1 .hl{color:var(--lime)}
-.lead{color:var(--muted);font-size:1.05rem;max-width:52ch}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 44px}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;
-     font-weight:600;font-size:.98rem;text-decoration:none;transition:transform .16s ease,background .16s ease}
-.btn:hover{transform:translateY(-2px)}
-.btn-gold{background:var(--lime);color:#10120a}
-.btn-line{border:1px solid var(--line);color:var(--ink)}
-.btn-line:hover{background:rgba(255,255,255,.05)}
-.links{border-top:1px solid var(--line);padding-top:26px}
-.links h2{font-family:'Sora',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.14em;
-          text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
-.grid a{display:block;padding:13px 16px;border:1px solid var(--line);border-radius:12px;
-        text-decoration:none;font-size:.95rem;transition:border-color .16s ease,background .16s ease}
-.grid a:hover{border-color:var(--violet);background:rgba(139,92,246,.07)}
-.grid a small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
-footer{position:relative;z-index:2;border-top:1px solid var(--line);padding:20px 24px;
-       color:var(--muted);font-size:.85rem;text-align:center}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+main.wrap{text-align:center;padding-top:60px}
+.crackwrap{max-width:420px;margin:0 auto 10px}
+h1{font-size:clamp(34px,5.4vw,56px);color:#fff;margin-top:10px}
+.lead{font-size:19px;color:var(--tx-2);max-width:46ch;margin:18px auto 0;line-height:1.6}
+.links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:38px}
+.chip{padding:13px 20px;border-radius:100px;font-size:14px;font-weight:500;color:var(--tx-2);text-decoration:none;
+  background:rgba(255,255,255,.06);box-shadow:0 0 0 1px rgba(255,255,255,.11) inset;transition:.2s}
+.chip:hover{color:#fff;background:rgba(255,255,255,.12)}
+#zig{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.4s var(--ease) .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
-<div class="glow"></div><div class="glow2"></div>
-
+<a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="brand" href="/">
-    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/>
-      </linearGradient></defs>
-      <rect width="64" height="64" rx="17" fill="url(#lg)"/>
-      <path d="M20 16h11v22h13v10H20z" fill="#b6f542"/>
-    </svg>
-    <span>Lumework</span>
-  </a>
+  <div class="wrap">
+    <a href="/" class="logo"><span class="mark" aria-hidden="true">L</span> Lumework</a>
+    <a href="/#quote" class="btn btn-glow btn-sm">Get your free audit</a>
+  </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <div class="code">404</div>
-    <h1>That page has <span class="hl">moved on</span>.</h1>
-    <p class="lead">The link you followed doesn't lead anywhere any more. Nothing is broken on your
-      side — here's the way back.</p>
+<main id="main" class="wrap">
+  <div class="crackwrap">
+    <svg viewBox="0 0 420 150" style="width:100%;height:auto" role="img" aria-label="A cracked wall with the number 404">
+      <rect x="10" y="10" width="400" height="130" rx="12" fill="#122c42"/>
+      <g stroke="rgba(255,255,255,.07)" stroke-width="1.5">
+        <line x1="10" y1="53" x2="410" y2="53"/><line x1="10" y1="96" x2="410" y2="96"/>
+        <line x1="110" y1="10" x2="110" y2="53"/><line x1="240" y1="10" x2="240" y2="53"/>
+        <line x1="70" y1="53" x2="70" y2="96"/><line x1="190" y1="53" x2="190" y2="96"/><line x1="320" y1="53" x2="320" y2="96"/>
+        <line x1="140" y1="96" x2="140" y2="140"/><line x1="280" y1="96" x2="280" y2="140"/>
+      </g>
+      <path id="zig" d="M150,140 L150,116 L176,116 L176,92 L202,92 L202,66 L228,66 L228,40 L254,40 L254,10"
+            fill="none" stroke="#ff8a4c" stroke-width="5" stroke-linecap="square"/>
+      <text x="210" y="92" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#8fd0ff" opacity=".9">404</text>
+    </svg>
+  </div>
 
-    <div class="ctas">
-      <a class="btn btn-gold" href="/">Back to the homepage</a>
-      <a class="btn btn-line" href="https://wa.me/27790227258">Ask us on WhatsApp</a>
-    </div>
+  <h1>That page has a <span class="bold">crack in it.</span></h1>
+  <p class="lead">The page you're after doesn't exist, or it moved. Nothing's broken on your end.</p>
 
-    <div class="links">
-      <h2>Or try one of these</h2>
-      <div class="grid">
-        <a href="/for/">Websites by industry<small>What your sector's site actually needs</small></a>
-        <a href="/blog/">Guides<small>Costs, local SEO, getting found online</small></a>
-        <a href="/#work">Our work<small>Recent builds and live sites</small></a>
-        <a href="/#quote">Free quote<small>60 seconds, no call needed</small></a>
-      </div>
-    </div>
+  <div class="links">
+    <a class="chip" href="/">Home</a>
+    <a class="chip" href="/#how">How it works</a>
+    <a class="chip" href="/#ai">AI receptionist</a>
+    <a class="chip" href="/#system">The system</a>
+    <a class="chip" href="/#math">The numbers</a>
+    <a class="chip" href="/#faq">FAQ</a>
+  </div>
+
+  <div style="margin-top:38px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
+    <a href="/" class="btn btn-ghost">← Back to site</a>
+    <a href="/#quote" class="btn btn-glow">Get your free audit</a>
   </div>
 </main>
 
-<footer>Lumework — web design for South African small businesses and trades.</footer>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lumework. All rights reserved.</span>
+    <span><a href="/">Home</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a></span>
+  </div>
+</footer>
 </body>
 </html>
