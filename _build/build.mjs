@@ -5,6 +5,7 @@
 // 4. rewrites sitemap.xml
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { NICHES } from './niches.mjs';
 import { header, floaters, footer, auditForm } from './partials.mjs';
@@ -43,6 +44,16 @@ for (const f of pages) {
        .replace(/<footer>[\s\S]*?<\/footer>/, footer());
   if (hasForm) s = s.replace(/<form class="qform" id="qform"[\s\S]*?<\/form>/, auditForm({ niche }));
   if (s !== before) { write(f, s); touched++; }
+}
+
+/* 3b · cache-busting: every page asks for /lw.css?v=<content hash>, so a deploy
+   never serves new HTML with an hour-old cached stylesheet or script */
+const ASSETS = ['lw.css', '_shared.css', 'site.js', 'scenes.js', 'niches.js'];
+const ver = Object.fromEntries(ASSETS.map(a => [a, createHash('sha1').update(read(a)).digest('hex').slice(0, 8)]));
+const assetRe = new RegExp(`((?:href|src)="/)(${ASSETS.map(a => a.replace('.', '\\.')).join('|')})(?:\\?v=[0-9a-f]+)?"`, 'g');
+for (const f of pages) {
+  const s = read(f), out = s.replace(assetRe, (m, pre, a) => `${pre}${a}?v=${ver[a]}"`);
+  if (out !== s) write(f, out);
 }
 
 /* 4 · sitemap */

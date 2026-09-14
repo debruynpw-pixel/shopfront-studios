@@ -78,7 +78,7 @@ export function footer() {
     </div>
     <div class="fbot">
       <span>© 2026 Lumework. All rights reserved.</span>
-      <span>Sources: <sup>1</sup> LocaliQ Home Services Search Advertising Benchmarks (2025, 3,211 campaigns) · <sup>2</sup> Angi cost data via This Old House (Mar 2026) · <sup>3</sup> Harvard Business Review, "The Short Life of Online Sales Leads" (2011). Industry figures on each page are cited beside them. Benchmarks, not a guarantee of individual results.</span>
+      <span>Every figure on this site is a published industry benchmark, with its source shown next to it. Benchmarks, not a guarantee of individual results.</span>
     </div>
   </div>
 </footer>`;
