@@ -1,5 +1,5 @@
 // Niche landing page templates. Chrome (header/footer/form) is injected by build.mjs afterwards.
-import { NICHES } from './niches.mjs';
+import { NICHES, SAFE_FAQ } from './niches.mjs';
 import { ARROW, esc } from './partials.mjs';
 
 const SITE = 'https://www.lumework.studio';
@@ -95,10 +95,10 @@ const heroCard = n => n.market === 'b2c' ? `
         <span class="door-chips" style="padding:0;margin:8px 0 22px">${n.buyers.map(([t]) => `<i>${t}</i>`).join('')}</span>
         <ul class="door-list">
           <li>Verified decision-makers, by name</li>
-          <li>Personalised outreach, written for ${esc(n.noun)}</li>
-          <li>Interested prospects handed straight to you</li>
+          <li>180–360 personalised emails a day</li>
+          <li>Sent from separate domains — your main email stays safe</li>
         </ul>
-        <div class="booked" style="color:var(--mint-2);background:rgba(56,224,200,.1);box-shadow:0 0 0 1px rgba(56,224,200,.28) inset"><span aria-hidden="true">⏱</span> Week 3: first outreach · Week 4+: prospects land</div>
+        <div class="booked" style="color:var(--mint-2);background:rgba(56,224,200,.1);box-shadow:0 0 0 1px rgba(56,224,200,.28) inset"><span aria-hidden="true">⏱</span> Week 3: first emails · Week 4+: prospects land</div>
       </div>`;
 
 const hero = n => `
@@ -260,6 +260,7 @@ export function b2cPage(n) {
 
 /* ═══ B2B · lead generation ═══ */
 export function b2bPage(n) {
+  n = { ...n, faq: [...n.faq, SAFE_FAQ] };                // every B2B page answers the domain-safety fear
   return head(n) + hero(n) + `
 <section class="nsec" id="buyers">
   <div class="wrap">
@@ -279,10 +280,10 @@ export function b2bPage(n) {
       <div class="timeline" data-anim="rise">
         <h3>Quick to set up</h3>
         <ol>
-          <li><b>Week 1</b><span>A 30-minute kickoff call. We agree exactly who your ideal ${esc(n.clientWord)} is and start building your list.</span></li>
-          <li><b>Weeks 1–3</b><span>We set everything up behind the scenes. Nothing for you to install or learn.</span></li>
-          <li><b>Week 3</b><span>Your first outreach goes out.</span></li>
-          <li><b>Week 4 onward</b><span>Interested prospects start landing with you.</span></li>
+          <li><b>Week 1</b><span>A 30-minute kickoff call. We agree exactly who your ideal ${esc(n.clientWord)} is, register your sending domains and start building your list.</span></li>
+          <li><b>Weeks 1–3</b><span>Your new inboxes warm up so emails land in the inbox, not spam. Nothing for you to install or learn.</span></li>
+          <li><b>Week 3</b><span>Your first emails go out — 180 to 360 every working day.</span></li>
+          <li><b>Week 4 onward</b><span>Replies come in. We sort them and hand you the interested prospects.</span></li>
         </ol>
         <p class="micro">Typical timeline. Your market and offer set the pace.</p>
       </div>
@@ -290,8 +291,8 @@ export function b2bPage(n) {
         <h3>What you don't have to do</h3>
         <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No hiring a sales rep</b><span>No salary, no ramp-up, no months of training.</span></div></div>
         <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No buying lists</b><span>We find and check every contact ourselves.</span></div></div>
-        <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No new software</b><span>Interested prospects come to you. That's the whole interface.</span></div></div>
-        <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No writing scripts</b><span>We write it, you approve it once.</span></div></div>
+        <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No risk to your main email</b><span>Everything is sent from separate domains we set up and warm up for you.</span></div></div>
+        <div class="gapitem"><div class="k k-yes" aria-hidden="true">✓</div><div><b>No writing emails</b><span>We write them, you approve the message once.</span></div></div>
       </div>
     </div>
   </div>

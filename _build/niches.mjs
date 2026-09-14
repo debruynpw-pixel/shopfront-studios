@@ -1,7 +1,8 @@
 // ═══ Niche data · single source of truth ═══
 // Every number here is sourced. Sources + confidence: see _build/SOURCES.md.
 // Add a niche = add one object, then `node _build/build.mjs`.
-// B2B copy rule: never name the outreach channel or any tool. "We reach out for you."
+// B2B copy rule (operator, 2026-09-14): say "personalised emails", "180–360 a day", separate sending domains.
+// NEVER name the tool (Instantly) and never say "cold".
 
 const lsaPhase1 = noun => ({
   tag: 'Phase 1 · happening now',
@@ -10,10 +11,11 @@ const lsaPhase1 = noun => ({
 });
 
 const b2bSteps = (who, what) => [
-  ['We map your ideal buyers', `${who} Then we build a verified list of real decision-makers — names, not generic inboxes.`],
-  ['We reach out for you', `Personalised outreach to every person on that list, written around ${what}. You approve the message once. We handle the rest.`],
-  ['Meetings land with you', 'Every interested prospect is handed straight to you, ready to book. You take the call and close it the way you already do.'],
+  ['We build your sending setup', 'New domains and inboxes that match your brand, warmed up for 2–3 weeks so your emails land in the inbox, not spam. Your main email address is never touched.'],
+  ['We find the people who buy', `${who} Then we build a verified list of real decision-makers — names, not generic inboxes, no bought lists.`],
+  ['180–360 emails a day, replies to you', `Personalised emails go out every working day, written around ${what}. We sort the replies and hand you the interested ones, ready to book.`],
 ];
+export const SAFE_FAQ = ['Will this put my email address at risk?', 'No. Emails go out from separate domains and inboxes we set up for you and warm up for two to three weeks first. Your main domain and your own inbox are never used.'];
 
 const WIN = 'Across 655,000 B2B deals, the average new-customer win rate was 19% (Ebsta × Pavilion, 2025).';
 
@@ -233,7 +235,7 @@ export const NICHES = [
     eyebrow: 'Lead generation · Commercial cleaning',
     h1: 'More cleaning contracts. <span class="bold">Less chasing.</span>',
     sub: 'We find the office managers, property managers and facility directors who sign cleaning contracts in your area, reach out on your behalf, and hand you the ones who want a walkthrough.',
-    stats: [['3 wks', 'Typical time to<br>first outreach'], ['0', 'Sales hires or new<br>software needed'], ['Named', 'Decision-makers,<br>not info@ inboxes']],
+    stats: [['3 wks', 'Typical time to<br>first emails'], ['0', 'Sales hires or new<br>software needed'], ['Named', 'Decision-makers,<br>not info@ inboxes']],
     buyersHead: 'The people who <span class="bold">sign cleaning contracts.</span>',
     buyersSub: 'We build your list around the buildings you want to clean, within the area your crews can cover.',
     buyers: [['Office managers', 'Multi-tenant and corporate offices'], ['Property managers', 'Commercial buildings and portfolios'], ['Facility directors', 'Campuses, warehouses and plants'], ['Practice managers', 'Medical, dental and veterinary clinics'], ['Operations managers', 'Gyms, dealerships and retail chains'], ['School &amp; church administrators', 'Private schools and places of worship']],
@@ -253,7 +255,7 @@ export const NICHES = [
       note: `Example contract: a 10,000 sq ft office cleaned five nights a week at $0.10 per sq ft is about $26,000 a year (rates of $0.07–$0.20 per sq ft per Housecall Pro, 2026). ${WIN} Your numbers will differ.` },
     auditLine: 'Who your best-fit buyers are, how many of them are within your service area, and what they find when they look you up.',
     faq: [
-      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first outreach typically goes out in about three weeks, and interested prospects usually start landing from week four.'],
+      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first emails typically go out in about three weeks, once the new inboxes are warmed up, and interested prospects usually start landing from week four.'],
       ['Do I need to do anything?', 'Approve the message once, then take the calls and walkthroughs. We handle finding the contacts and reaching out.'],
       ['Can you target only buildings we can service?', 'Yes. We build the list around your service area, the building types and the square footage your crews handle best.'],
       ['Who are you reaching out to?', 'Named decision-makers — office managers, property managers and facility directors — not generic inboxes or bought lists.'],
@@ -269,7 +271,7 @@ export const NICHES = [
     eyebrow: 'Lead generation · Managed IT',
     h1: 'More managed IT clients. <span class="bold">Without a sales hire.</span>',
     sub: 'We find the business owners, COOs and practice managers in your market who are ready to switch providers, reach out on your behalf, and hand you the ones who want to talk.',
-    stats: [['71%', 'Of MSPs say winning new<br>customers is #1 challenge <small>Kaseya 2026</small>'], ['1 in 3', 'Say most new clients switch<br>from another MSP <small>Kaseya 2026</small>'], ['3 wks', 'Typical time to<br>first outreach']],
+    stats: [['71%', 'Of MSPs say winning new<br>customers is #1 challenge <small>Kaseya 2026</small>'], ['1 in 3', 'Say most new clients switch<br>from another MSP <small>Kaseya 2026</small>'], ['3 wks', 'Typical time to<br>first emails']],
     buyersHead: 'The people who <span class="bold">sign MSP agreements.</span>',
     buyersSub: 'Built around the company size, industries and locations where your best clients already are.',
     buyers: [['Owners &amp; CEOs', '20–200 employee companies'], ['COOs &amp; operations directors', 'Growing firms outgrowing their IT'], ['Practice managers', 'Medical, dental and legal practices'], ['Office managers', 'Firms without an IT department'], ['CFOs &amp; controllers', 'Accounting and financial firms'], ['IT managers', 'One-person IT teams needing backup']],
@@ -289,7 +291,7 @@ export const NICHES = [
       note: `Kaseya's 2026 State of the MSP survey (1,061 MSPs): the most common monthly revenue per client is under $1,000 (30% of MSPs), and 55% say a typical client spends under $25,000 a year. The $18,000 default is an example. ${WIN}` },
     auditLine: 'Who your best-fit buyers are, how many of them are in your market, and what they find when they look you up.',
     faq: [
-      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first outreach typically goes out in about three weeks, and interested prospects usually start landing from week four.'],
+      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first emails typically go out in about three weeks, once the new inboxes are warmed up, and interested prospects usually start landing from week four.'],
       ['Can you target specific industries or compliance needs?', 'Yes. Healthcare, legal, financial, manufacturing — whatever your best clients look like, the list is built around it.'],
       ['Do I need to do anything?', 'Approve the message once, then take the discovery calls. We handle finding the contacts and reaching out.'],
       ['Who are you reaching out to?', 'Named decision-makers — owners, COOs, practice managers — not generic inboxes or bought lists.'],
@@ -305,7 +307,7 @@ export const NICHES = [
     eyebrow: 'Lead generation · Accounting & bookkeeping',
     h1: 'More monthly clients <span class="bold">for your firm.</span>',
     sub: 'We find the business owners in your ideal niche who need a bookkeeper, CPA or fractional CFO, reach out on your behalf, and hand you the ones who want to talk.',
-    stats: [['$250–499', 'Most common monthly<br>bookkeeping fee <small>Ignition 2025</small>'], ['1 in 3', 'Firms charge under<br>$500 a month <small>Ignition 2025</small>'], ['3 wks', 'Typical time to<br>first outreach']],
+    stats: [['$250–499', 'Most common monthly<br>bookkeeping fee <small>Ignition 2025</small>'], ['1 in 3', 'Firms charge under<br>$500 a month <small>Ignition 2025</small>'], ['3 wks', 'Typical time to<br>first emails']],
     buyersHead: 'The owners who <span class="bold">need you monthly.</span>',
     buyersSub: 'The best firms niche down. We build your list around the business types you serve best.',
     buyers: [['Owners of $1M–$20M businesses', 'Outgrowing DIY books'], ['Ecommerce founders', 'Multi-channel sales and inventory'], ['Restaurant groups', 'Multi-location and franchise'], ['Contractors &amp; trades', 'Job costing and payroll'], ['Real estate investors', 'Portfolios and property managers'], ['Medical &amp; dental practices', 'Practice owners and managers']],
@@ -325,7 +327,7 @@ export const NICHES = [
       note: `Ignition 2025 pricing benchmark (219 US firms): the most common monthly bookkeeping fee is $250–$499 (29% of firms), then $500–$749 (27%). The $6,000 default is $500 a month for a year. ${WIN}` },
     auditLine: 'Who your best-fit clients are, how many of them are in your market, and what they find when they look your firm up.',
     faq: [
-      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first outreach typically goes out in about three weeks, and interested prospects usually start landing from week four.'],
+      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first emails typically go out in about three weeks, once the new inboxes are warmed up, and interested prospects usually start landing from week four.'],
       ['Can you target a specific niche?', 'Yes, and we recommend it. Ecommerce, restaurants, contractors, medical — the list and the message are built around the clients you serve best.'],
       ['Will this bring in tax-only clients?', 'Only if you want them. We aim at the monthly bookkeeping, advisory or fractional CFO clients you choose.'],
       ['Who are you reaching out to?', 'Named business owners and decision-makers — not generic inboxes or bought lists.'],
@@ -341,7 +343,7 @@ export const NICHES = [
     eyebrow: 'Lead generation · Staffing & recruiting',
     h1: 'More clients with <span class="bold">roles to fill.</span>',
     sub: 'We find the HR directors, plant managers and hiring managers in your verticals, reach out on your behalf, and hand you the ones with open roles who want to talk.',
-    stats: [['20%', 'Most common direct-hire fee,<br>% of first-year salary <small>SIA</small>'], ['−3%', 'US staffing revenue<br>forecast for 2025 <small>SIA 2026</small>'], ['3 wks', 'Typical time to<br>first outreach']],
+    stats: [['20%', 'Most common direct-hire fee,<br>% of first-year salary <small>SIA</small>'], ['−3%', 'US staffing revenue<br>forecast for 2025 <small>SIA 2026</small>'], ['3 wks', 'Typical time to<br>first emails']],
     buyersHead: 'The people who <span class="bold">sign job orders.</span>',
     buyersSub: 'Built around the verticals, roles and locations where your recruiters already win.',
     buyers: [['HR directors', 'Mid-size and growing companies'], ['Plant &amp; warehouse managers', 'Light industrial and logistics'], ['Operations VPs', 'Multi-site employers'], ['Hiring managers', 'Healthcare, IT and finance teams'], ['Talent acquisition leads', 'Companies with hiring spikes'], ['Owners', 'Businesses without an HR department']],
@@ -361,7 +363,7 @@ export const NICHES = [
       note: `The most common direct-hire fee is 20% of first-year salary, charged by 42% of firms (SIA North America Staffing Company Survey, 2021). The $12,000 default is one placement at a $60,000 salary. ${WIN}` },
     auditLine: 'Who your best-fit employers are, how many of them are in your market, and what they find when they look you up.',
     faq: [
-      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first outreach typically goes out in about three weeks, and interested prospects usually start landing from week four.'],
+      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first emails typically go out in about three weeks, once the new inboxes are warmed up, and interested prospects usually start landing from week four.'],
       ['Can you focus on one vertical?', 'Yes. Light industrial, healthcare, IT, finance — the list and the message are built around where you place best.'],
       ['Do I need to do anything?', 'Approve the message once, then take the calls. We handle finding the contacts and reaching out.'],
       ['Who are you reaching out to?', 'Named decision-makers — HR directors, hiring managers, plant managers — not generic inboxes or bought lists.'],
@@ -377,7 +379,7 @@ export const NICHES = [
     eyebrow: 'Lead generation · Freight & logistics',
     h1: 'More shippers <span class="bold">on your board.</span>',
     sub: 'We find the shipping managers, logistics directors and supply chain leads who move freight every week, reach out on your behalf, and hand you the ones ready to try a new broker.',
-    stats: [['$261', 'Avg truckload gross<br>margin per load <small>TIA Q3 2024</small>'], ['−8.9%', 'Margin per load,<br>year over year <small>TIA Q3 2024</small>'], ['3 wks', 'Typical time to<br>first outreach']],
+    stats: [['$261', 'Avg truckload gross<br>margin per load <small>TIA Q3 2024</small>'], ['−8.9%', 'Margin per load,<br>year over year <small>TIA Q3 2024</small>'], ['3 wks', 'Typical time to<br>first emails']],
     buyersHead: 'The people who <span class="bold">tender the loads.</span>',
     buyersSub: 'Built around the lanes, freight types and shipper profiles you already move well.',
     buyers: [['Shipping managers', 'Manufacturers and distributors'], ['Logistics directors', 'Mid-size shippers'], ['Supply chain managers', 'Multi-site operations'], ['Warehouse managers', 'DCs and fulfillment centers'], ['Ecommerce ops leads', 'Brands shipping LTL and FTL'], ['Owners', 'Shippers without a logistics team']],
@@ -397,7 +399,7 @@ export const NICHES = [
       note: `Truckload gross margin averaged $261 per load (TIA 3PL Market Report, Q3 2024). The $26,100 default is a shipper tendering two loads a week for 50 weeks. ${WIN}` },
     auditLine: 'Which shippers fit your lanes, how many of them are in your market, and what they find when they look you up.',
     faq: [
-      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first outreach typically goes out in about three weeks, and interested prospects usually start landing from week four.'],
+      ['How quickly can this start?', 'The kickoff call takes 30 minutes. Your first emails typically go out in about three weeks, once the new inboxes are warmed up, and interested prospects usually start landing from week four.'],
       ['Can you target specific lanes or freight types?', 'Yes. Reefer, flatbed, LTL, specific regions — the list is built around the freight you move best.'],
       ['Do I need to do anything?', 'Approve the message once, then take the calls. We handle finding the contacts and reaching out.'],
       ['Who are you reaching out to?', 'Named decision-makers — shipping managers, logistics directors, supply chain leads — not generic inboxes or bought lists.'],
