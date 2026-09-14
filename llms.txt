@@ -1,27 +1,41 @@
 # Lumework
 
-> Lumework runs Google Ads, Local Services Ads, AI receptionists and conversion websites for foundation repair and basement waterproofing contractors, focused on Texas and Oklahoma (Dallas-Fort Worth, Houston, Austin, San Antonio, Oklahoma City, Tulsa). We report on one number: cost per booked inspection.
+> Lumework is a US lead generation agency with two services. For local home service businesses (foundation repair, roofing, HVAC, plumbing, pest control) we build conversion websites, run Google Ads and Local Services Ads, and answer every call with an AI receptionist — more calls to the phone, reported as cost per booked job. For B2B service companies (commercial cleaning, managed IT, accounting and bookkeeping, staffing and recruiting, freight brokerage) we run done-for-you lead generation: we find ideal buyers, reach out on the client's behalf and hand over interested prospects — reported as cost per booked meeting. We work across the United States.
 
-Founder: Pieter de Bruyn · Contact: pieter@trylumework.com · Free written audit: https://www.lumework.studio/audit
+Founder: Pieter de Bruyn · Contact: pieter@trylumework.com · Mailing address: 18484 Preston Rd, Ste 102 #661, Dallas, TX 75252 · Free written audit: https://www.lumework.studio/audit
+
+## Local businesses
+- [Foundation repair](https://www.lumework.studio/for/foundation-repair): Google Ads, Local Services and an AI receptionist for foundation & waterproofing contractors.
+- [Roofing](https://www.lumework.studio/for/roofing): More roof inspections from Google Ads and Local Services.
+- [HVAC](https://www.lumework.studio/for/hvac): More booked service calls and system replacements.
+- [Plumbing](https://www.lumework.studio/for/plumbing): More booked jobs, emergencies answered at night.
+- [Pest control](https://www.lumework.studio/for/pest-control): More inspections and recurring plans.
+
+## B2B companies
+- [Commercial cleaning](https://www.lumework.studio/for/commercial-cleaning): Meetings with office, property and facility managers.
+- [Managed IT / MSPs](https://www.lumework.studio/for/managed-it): Meetings with owners, COOs and practice managers.
+- [Accounting & bookkeeping](https://www.lumework.studio/for/accounting-firms): Meetings with business owners who need monthly accounting.
+- [Staffing & recruiting](https://www.lumework.studio/for/staffing-agencies): Meetings with HR directors and hiring managers.
+- [Freight & logistics](https://www.lumework.studio/for/freight-brokers): Meetings with shipping and logistics managers.
 
 ## Services
-- Google Verified / Local Services Ads setup and management (pay per lead)
-- LSA to Google Ads (Performance Max, pay-per-lead) migration
+- Conversion websites for home service companies
 - Google Search and Performance Max management
-- AI receptionist: 24/7 answering, qualification and inspection booking
-- Conversion websites for foundation repair contractors
+- Google Verified / Local Services Ads setup, management and migration into Google Ads
+- AI receptionist: 24/7 answering, qualification and booking into the client's own calendar
 - Google Business Profile and reviews
+- B2B lead generation: ideal-buyer mapping, verified decision-maker lists, done-for-you outreach, interested prospects handed to the client
 
 ## Guides
-- [Google Ads for foundation repair](https://www.lumework.studio/foundation-repair-google-ads): Search ads vs Local Services, real cost-per-lead data, and the leaks we find in most accounts.
 - [LSA → Google Ads migration](https://www.lumework.studio/lsa-migration): The phases, what carries over, what doesn't, and the checklist to finish before your 14-day notice.
-- [Google Guaranteed → Google Verified](https://www.lumework.studio/google-guaranteed): What changed in October 2025, what the new badge means, and what Google checks for foundation companies.
-- [AI receptionist](https://www.lumework.studio/ai-receptionist): Why missed calls cost more than one job on Google, and what a 24/7 AI receptionist actually does.
-- [Foundation repair websites](https://www.lumework.studio/foundation-repair-websites): What homeowners type into Google before they call, and what has to sit above the fold.
+- [Google Guaranteed → Google Verified](https://www.lumework.studio/google-guaranteed): What changed in October 2025 and what the new badge means.
+- [AI receptionist](https://www.lumework.studio/ai-receptionist): Why missed calls cost more than one job, and what a 24/7 AI receptionist does.
+- [Google Ads for foundation repair](https://www.lumework.studio/foundation-repair-google-ads) · [Foundation repair websites](https://www.lumework.studio/foundation-repair-websites)
 
 ## Key facts we cite
 - Google replaced Google Guaranteed with Google Verified on October 20, 2025 and ended the money-back guarantee.
-- Local Services Ads are migrating into Google Ads as Performance Max with a pay-per-lead goal (Phase 1 Aug 2026; service-area businesses late 2026; the rest 2027). Lead history carries over; performance reports do not.
-- General contractors averaged $165.67 per lead on Google Search ads (LocaliQ 2025, 3,211 campaigns).
-- Average foundation repair job is about $5,179 (Angi data via This Old House, 2026).
-- Texas has no state license for foundation repair contractors.
+- Local Services Ads are migrating into Google Ads as Performance Max with a pay-per-lead goal. Phase 1 (Aug 2026) names plumbing, HVAC, electrical, appliance repair, house cleaning, lawn care, roofing, pest control and moving; service-area businesses late 2026; everything else 2027. Lead history carries over; performance reports do not.
+- Google Search ads cost per lead (LocaliQ 2025): roofing & gutters $228.15; AC $127.74; heating $129.02; plumbing $129.02; general contractors $165.67; all home services $90.92.
+- Average job: foundation repair ~$5,179 (This Old House 2026); roof replacement ~$9,608, HVAC system ~$7,500, plumbing job ~$341, pest control visit ~$172 (Angi 2026).
+- 71% of MSPs say winning new customers is their top challenge (Kaseya State of the MSP 2026).
+- Average B2B new-customer win rate 19% (Ebsta × Pavilion 2025).

@@ -14,7 +14,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ── WhatsApp links: <a data-wa="prefilled message"> ── */
 document.querySelectorAll('[data-wa]').forEach(a => {
-  const msg = a.dataset.wa || "Hi Pieter - I'd like the free audit for my foundation repair company.";
+  const msg = a.dataset.wa || "Hi Pieter - I'd like the free audit for my business.";
   a.href = `https://wa.me/${LW.WA_NUMBER}?text=${encodeURIComponent(msg)}`;
   a.target = '_blank'; a.rel = 'noopener noreferrer';
 });
@@ -128,9 +128,22 @@ if (form){
     if (first) setTimeout(() => first.focus({preventScroll:true}), 350);
   };
 
+  // "who do you sell to" decides which questions show; hidden fields are disabled so they don't submit
+  const branches = [...form.querySelectorAll('[data-branch]')];
+  const setMarket = m => branches.forEach(el => {
+    const on = el.dataset.branch === m;
+    el.hidden = !on;
+    el.querySelectorAll('input,select,textarea').forEach(i => { i.disabled = !on; });
+  });
+  if (branches.length){
+    setMarket(form.querySelector('input[name=market]:checked')?.value || null);
+    form.querySelectorAll('input[name=market][type=radio]').forEach(r => r.addEventListener('change', () => setMarket(r.value)));
+  }
+
   const validate = stepEl => {
     let ok = true;
     stepEl.querySelectorAll('.field').forEach(f => {
+      if (f.closest('[hidden]')) return;
       const inp = f.querySelector('input[required]:not([type=radio]),select[required],textarea[required]');
       const radios = f.querySelectorAll('input[type=radio]');
       let bad = false;
@@ -180,7 +193,7 @@ if (form){
       const res = await fetch(LW.FORM_ENDPOINT, {
         method:'POST',
         headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body: JSON.stringify({ ...data, _subject:`Free audit request - ${data.company || data.name}`, _template:'table', _captcha:'false' })
+        body: JSON.stringify({ ...data, _subject:`Free audit request (${(data.market || '').toUpperCase()}) - ${data.industry || ''} - ${data.company || data.name}`, _template:'table', _captcha:'false' })
       });
       const j = await res.json().catch(() => ({}));
       sent = res.ok && String(j.success) === 'true';
@@ -193,4 +206,112 @@ if (form){
     // never lose a lead: if the email service didn't confirm, hand the details to WhatsApp instead
     setTimeout(() => { location.href = sent ? '/thank-you' : waUrl(data); }, 250);
   });
+}
+
+/* ═════════ ROI CALCULATOR · <div data-calc [data-niche="slug"]> ═════════
+   Niche benchmarks come from /niches.js (generated from _build/niches.mjs). */
+const NICHES = window.LW_NICHES || [];
+const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+const lc = s => s.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase());   // 'Roofing avg' -> 'roofing avg', 'AC avg' stays
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+document.querySelectorAll('[data-calc]').forEach(host => {
+  const fixed = host.dataset.niche;
+  let niche = NICHES.find(n => n.slug === fixed) || NICHES.find(n => n.market === 'b2c');
+  if (!niche) return;
+
+  host.innerHTML = (fixed ? '' : `<div class="calctop">
+      <div class="tabs" role="tablist" aria-label="Business type">
+        <button type="button" role="tab" data-mode="b2c">Local business</button>
+        <button type="button" role="tab" data-mode="b2b">B2B company</button>
+      </div>
+      <label class="calcsel"><span>Industry</span><select aria-label="Industry"></select></label>
+    </div>`) + `<div class="calc">
+      <form class="calcrows" onsubmit="return false" aria-label="Return calculator"></form>
+      <div class="result" aria-live="polite"></div>
+    </div>
+    <p class="micro calc-note"></p>`;
+  const rows = host.querySelector('.calcrows'), res = host.querySelector('.result'), note = host.querySelector('.calc-note');
+  const sel = host.querySelector('.calcsel select');
+
+  const paint = i => i.style.setProperty('--v', (i.value - i.min) / (i.max - i.min) * 100 + '%');
+  const slider = (k, label, min, max, step, val, fmt, small = '') =>
+    `<div class="slide"><div class="slabel"><label for="c-${k}">${label}</label><output id="o-${k}" for="c-${k}" data-fmt="${fmt}"></output></div>
+     <input type="range" id="c-${k}" min="${min}" max="${max}" step="${step}" value="${val}">${small}</div>`;
+  const fmtv = (f, v) => f === 'usd' ? usd(v) : v + (f === 'pct' ? '%' : '');
+  const v = k => +host.querySelector('#c-' + k).value;
+
+  function build(){
+    const c = niche.calc;
+    if (niche.market === 'b2c'){
+      rows.innerHTML =
+        slider('spend', 'Monthly ad spend', 500, 10000, 250, 2000, 'usd', '<small>Paid to Google directly by you, never through us.</small>') +
+        slider('cpl', 'Cost per lead', c.cplMin, c.cplMax, 1, c.cpl, 'usd',
+          `<div class="chips"><button type="button" class="cpl-chip" data-cpl="${c.cpl}">${esc(c.cplLabel)} · ${usd(c.cpl)}</button><button type="button" class="cpl-chip" data-cpl="${Math.round(c.cpl * .7)}">30% lower · ${usd(c.cpl * .7)}</button></div>`) +
+        slider('book', `Leads that book ${esc(niche.unitA)}`, 10, 90, 1, c.book, 'pct') +
+        slider('close', `${esc(niche.unitsCap)} that turn into paid work`, 10, 90, 1, c.close, 'pct') +
+        slider('job', esc(c.jobLabel), c.jobMin, c.jobMax, c.jobStep, c.job, 'usd');
+    } else {
+      rows.innerHTML =
+        slider('meet', 'Qualified sales meetings per month', 2, 40, 1, c.meetings, 'num', '<small>An input for the math, not a promise. The audit sizes your market.</small>') +
+        slider('win', 'Meetings that become clients', 5, 60, 1, c.close, 'pct') +
+        slider('val', esc(c.valueLabel), c.valueMin, c.valueMax, c.valueStep, c.value, 'usd');
+    }
+    rows.querySelectorAll('.cpl-chip').forEach(b => b.addEventListener('click', () => { host.querySelector('#c-cpl').value = b.dataset.cpl; run(); }));
+    note.innerHTML = c.note;
+    run();
+  }
+
+  function run(){
+    rows.querySelectorAll('input[type=range]').forEach(i => { paint(i); const o = host.querySelector('#o-' + i.id.slice(2)); o.textContent = fmtv(o.dataset.fmt, +i.value); });
+    const c = niche.calc;
+    if (niche.market === 'b2c'){
+      const out = cpl => { const leads = Math.floor(v('spend') / cpl), booked = Math.round(leads * v('book') / 100), won = Math.round(booked * v('close') / 100); return { leads, booked, won, rev: won * v('job') }; };
+      const r = out(v('cpl')), base = out(c.cpl);
+      const cmp = v('cpl') < c.cpl && r.rev > base.rev
+        ? `At the ${esc(lc(c.cplLabel))} of ${usd(c.cpl)} a lead, the same budget buys <b>${base.leads} leads, ${usd(base.rev)}</b>. That's <b>${usd(r.rev - base.rev)} a month</b> of difference.`
+        : `At ${usd(v('cpl'))} a lead you're at or above the ${esc(lc(c.cplLabel))}. Cut it 30% and the same budget buys <b>${out(Math.round(v('cpl') * .7)).leads - r.leads} more leads</b> a month.`;
+      res.innerHTML = `<h4>Every month, on these numbers</h4><div class="roi">${usd(r.rev)}</div>
+        <p class="roas-line">in ${esc(niche.revLabel)} · <b>${(r.rev / v('spend')).toFixed(1)}×</b> your ad spend</p>
+        <div class="rgrid"><div><b>${r.leads}</b><span>Leads</span></div><div><b>${r.booked}</b><span>${esc(niche.unitsCap)}</span></div><div><b>${r.won}</b><span>Paid jobs</span></div></div>
+        <p class="compare">${cmp}</p><a href="#quote" class="btn btn-ink">Check these against my real account →</a>`;
+      rows.querySelectorAll('.cpl-chip').forEach(b => b.setAttribute('aria-pressed', +b.dataset.cpl === v('cpl')));
+    } else {
+      const clients = v('meet') * v('win') / 100, added = clients * v('val');
+      res.innerHTML = `<h4>Every month, on these numbers</h4><div class="roi">${usd(added)}</div>
+        <p class="roas-line">in new first-year client value · <b>${usd(added * 12)}</b> over 12 months of meetings</p>
+        <div class="rgrid"><div><b>${v('meet')}</b><span>Meetings</span></div><div><b>${+clients.toFixed(1)}</b><span>New clients</span></div><div><b>${usd(v('val') / 1000)}k</b><span>Per client</span></div></div>
+        <p class="compare">${esc(c.compare)}</p><a href="#quote" class="btn btn-ink">Size my market in the audit →</a>`;
+    }
+  }
+
+  function setMode(m){
+    host.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-selected', b.dataset.mode === m));
+    sel.innerHTML = NICHES.filter(n => n.market === m).map(n => `<option value="${n.slug}">${esc(n.name)}</option>`).join('');
+    if (niche.market !== m) niche = NICHES.find(n => n.market === m);
+    sel.value = niche.slug;
+    build();
+  }
+  rows.addEventListener('input', run);
+  if (sel){
+    host.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+    sel.addEventListener('change', () => { niche = NICHES.find(n => n.slug === sel.value); build(); });
+    setMode(niche.market);
+  } else build();
+});
+
+/* ═════════ AI RECEPTIONIST DEMO · tabs swap the call per industry ═════════ */
+const demo = document.getElementById('aidemo');
+if (demo){
+  const tabs = [...demo.querySelectorAll('[role=tab]')];
+  const show = slug => {
+    const n = NICHES.find(x => x.slug === slug);
+    if (!n || !n.chat) return;
+    tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.niche === slug));
+    demo.querySelector('[data-chat=time]').textContent = 'Incoming call · ' + n.chat.time;
+    demo.querySelector('[data-chat=lines]').innerHTML = n.chat.lines.map(([who, txt]) =>
+      `<div class="msg ${who === 'c' ? 'them' : 'ai'}">${esc(who === 'c' ? `"${txt}"` : txt)}</div>`).join('');
+    demo.querySelector('[data-chat=booked]').textContent = n.chat.booked;
+  };
+  tabs.forEach(t => t.addEventListener('click', () => show(t.dataset.niche)));
 }

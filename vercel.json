@@ -5,8 +5,10 @@
   "redirects": [
     { "source": "/blog", "destination": "/guides", "permanent": true },
     { "source": "/blog/:path*", "destination": "/guides", "permanent": true },
-    { "source": "/for", "destination": "/", "permanent": true },
-    { "source": "/for/:path*", "destination": "/", "permanent": true },
+    { "source": "/for", "destination": "/#industries", "permanent": false },
+    { "source": "/for/plumbers", "destination": "/for/plumbing", "permanent": true },
+    { "source": "/for/accountants", "destination": "/for/accounting-firms", "permanent": true },
+    { "source": "/for/:old(attorneys|auto-repair|dentists|electricians|gyms|index|optometrists|restaurants|salons|tyre-shops|vets|_TEMPLATE-NICHE)", "destination": "/", "permanent": true },
     { "source": "/work", "destination": "/", "permanent": true },
     { "source": "/lp-a-48hour", "destination": "/", "permanent": true },
     { "source": "/lp-b-guarantee", "destination": "/", "permanent": true },
