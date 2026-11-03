@@ -3,43 +3,133 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/blog", "destination": "/guides", "permanent": true },
-    { "source": "/blog/:path*", "destination": "/guides", "permanent": true },
-    { "source": "/for", "destination": "/#industries", "permanent": false },
-    { "source": "/for/plumbers", "destination": "/for/plumbing", "permanent": true },
-    { "source": "/for/accountants", "destination": "/for/accounting-firms", "permanent": true },
-    { "source": "/for/:old(attorneys|auto-repair|dentists|electricians|gyms|index|optometrists|restaurants|salons|tyre-shops|vets|_TEMPLATE-NICHE)", "destination": "/", "permanent": true },
-    { "source": "/work", "destination": "/", "permanent": true },
-    { "source": "/lp-a-48hour", "destination": "/", "permanent": true },
-    { "source": "/lp-b-guarantee", "destination": "/", "permanent": true },
-    { "source": "/lp-c-teardown", "destination": "/", "permanent": true },
-    { "source": "/lp-webdesign-cpt", "destination": "/", "permanent": true },
-    { "source": "/free-audit", "destination": "/audit", "permanent": true }
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "shopfront-studios.vercel.app"
+        }
+      ],
+      "destination": "https://www.lumework.studio/$1",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/for",
+      "destination": "/#industries",
+      "permanent": false
+    },
+    {
+      "source": "/for/plumbers",
+      "destination": "/for/plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/for/accountants",
+      "destination": "/for/accounting-firms",
+      "permanent": true
+    },
+    {
+      "source": "/for/:old(attorneys|auto-repair|dentists|electricians|gyms|index|optometrists|restaurants|salons|tyre-shops|vets|_TEMPLATE-NICHE)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lp-a-48hour",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lp-b-guarantee",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lp-c-teardown",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lp-webdesign-cpt",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/free-audit",
+      "destination": "/audit",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" }
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        }
       ]
     },
     {
       "source": "/(.*)\\.(png|jpg|jpeg|webp|avif|svg|ico|woff2)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.(css|js)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
+      ]
     },
     {
       "source": "/llms.txt",
       "headers": [
-        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
       ]
     }
   ]
