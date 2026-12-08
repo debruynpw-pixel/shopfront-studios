@@ -1,14 +1,1 @@
-{
-  "name": "Lumework — Booked Inspections for Foundation Contractors",
-  "short_name": "Lumework",
-  "description": "Websites, Google Guaranteed, AI receptionist and pay-per-lead ads for foundation repair contractors in TX and OK.",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#061420",
-  "theme_color": "#061420",
-  "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
-}
+{"name":"Lumework","short_name":"Lumework","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#99E2FF","background_color":"#99E2FF","display":"browser"}

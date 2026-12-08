@@ -1,41 +1,56 @@
 # Lumework
 
-> Lumework is a US lead generation agency with two services. For local home service businesses (foundation repair, roofing, HVAC, plumbing, pest control) we build conversion websites, run Google Ads and Local Services Ads, and answer every call with an AI receptionist — more calls to the phone, reported as cost per booked job. For B2B service companies (commercial cleaning, managed IT, accounting and bookkeeping, staffing and recruiting, freight brokerage) we run done-for-you lead generation: we find ideal buyers, reach out on the client's behalf and hand over interested prospects — reported as cost per booked meeting. We work across the United States.
+> Lumework is a lead generation agency working in the United States and South Africa. For local service businesses it builds conversion websites, runs Google Ads (and, in the US, Local Services Ads) and answers calls with an AI receptionist. For B2B companies it runs done-for-you lead generation: it finds the buyers, emails the decision-makers from separate sending domains, follows up and hands over the people who want to talk.
 
-Founder: Pieter de Bruyn · Contact: pieter@trylumework.com · Mailing address: 18484 Preston Rd, Ste 102 #661, Dallas, TX 75252 · Free written audit: https://www.lumework.studio/audit
+Founder: Pieter de Bruyn · Email: pieter@trylumework.com · US mailing address: 18484 Preston Rd, Ste 102 #661, Dallas, TX 75252 · South Africa WhatsApp: +27 79 022 7258
+Prices are not published. US: free written audit within 24 hours on a working day. South Africa: free homepage mockup before paying for a website; fixed monthly quote for lead generation after a short first call.
 
-## Local businesses
-- [Foundation repair](https://www.lumework.studio/for/foundation-repair): Google Ads, Local Services and an AI receptionist for foundation & waterproofing contractors.
-- [Roofing](https://www.lumework.studio/for/roofing): More roof inspections from Google Ads and Local Services.
-- [HVAC](https://www.lumework.studio/for/hvac): More booked service calls and system replacements.
-- [Plumbing](https://www.lumework.studio/for/plumbing): More booked jobs, emergencies answered at night.
-- [Pest control](https://www.lumework.studio/for/pest-control): More inspections and recurring plans.
+## United States
+- [Lumework](https://www.lumework.studio/): Websites, Google Ads and an AI receptionist for home service companies. Done-for-you lead generation for B2B. Free written audit within 24 hours.
+- [Websites & Google Ads for Home Service Companies](https://www.lumework.studio/website): Conversion websites, Google Ads, Local Services Ads and an AI receptionist for US home service companies. More booked jobs, reported as cost per booked job. Free written audit.
+- [B2B Lead Generation Agency](https://www.lumework.studio/leads): Done-for-you B2B lead generation for US service companies. We find your ideal buyers, reach out on your behalf and put interested prospects on your calendar. Free written audit.
+- [Roofing Marketing Agency](https://www.lumework.studio/for/roofing): Google Ads, Local Services Ads, a conversion website and an AI receptionist for roofing companies across the US. Built to book roof inspections. Free audit.
+- [HVAC Marketing Agency](https://www.lumework.studio/for/hvac): Google Ads, Local Services Ads, a conversion website and an AI receptionist for HVAC companies across the US. More booked service calls and replacements. Free audit.
+- [Plumbing Marketing Agency](https://www.lumework.studio/for/plumbing): Google Ads, Local Services Ads, a conversion website and an AI receptionist for plumbing companies across the US. More booked jobs, every emergency answered. Free audit.
+- [Pest Control Marketing Agency](https://www.lumework.studio/for/pest-control): Google Ads, Local Services Ads, a conversion website and an AI receptionist for pest control companies across the US. More inspections, more recurring plans. Free audit.
+- [Lead Generation for Commercial Cleaning Companies](https://www.lumework.studio/for/commercial-cleaning): Done-for-you lead generation for commercial cleaning and janitorial companies. We find the office, property and facility managers who sign contracts and put meetings on your calendar.
+- [MSP Lead Generation](https://www.lumework.studio/for/managed-it): Done-for-you lead generation for MSPs and managed IT providers. We find the owners, COOs and practice managers who buy managed IT and put meetings on your calendar.
+- [Lead Generation for Accounting & Bookkeeping Firms](https://www.lumework.studio/for/accounting-firms): Done-for-you lead generation for accounting, bookkeeping and CPA firms. We find business owners who need monthly accounting and put meetings on your calendar.
+- [Lead Generation for Staffing & Recruiting Agencies](https://www.lumework.studio/for/staffing-agencies): Done-for-you lead generation for staffing and recruiting agencies. We find HR directors and hiring managers with roles to fill and put meetings on your calendar.
+- [Lead Generation for Freight Brokers](https://www.lumework.studio/for/freight-brokers): Done-for-you lead generation for freight brokers and 3PLs. We find shipping and logistics managers who move freight every week and put meetings on your calendar.
+- [Foundation repair](https://www.lumework.studio/for/foundation-repair): Google Ads, Local Services and an AI receptionist for foundation and waterproofing contractors.
 
-## B2B companies
-- [Commercial cleaning](https://www.lumework.studio/for/commercial-cleaning): Meetings with office, property and facility managers.
-- [Managed IT / MSPs](https://www.lumework.studio/for/managed-it): Meetings with owners, COOs and practice managers.
-- [Accounting & bookkeeping](https://www.lumework.studio/for/accounting-firms): Meetings with business owners who need monthly accounting.
-- [Staffing & recruiting](https://www.lumework.studio/for/staffing-agencies): Meetings with HR directors and hiring managers.
-- [Freight & logistics](https://www.lumework.studio/for/freight-brokers): Meetings with shipping and logistics managers.
-
-## Services
-- Conversion websites for home service companies
-- Google Search and Performance Max management
-- Google Verified / Local Services Ads setup, management and migration into Google Ads
-- AI receptionist: 24/7 answering, qualification and booking into the client's own calendar
-- Google Business Profile and reviews
-- B2B lead generation: ideal-buyer mapping, verified decision-maker lists, done-for-you outreach, interested prospects handed to the client
-
-## Guides
-- [LSA → Google Ads migration](https://www.lumework.studio/lsa-migration): The phases, what carries over, what doesn't, and the checklist to finish before your 14-day notice.
-- [Google Guaranteed → Google Verified](https://www.lumework.studio/google-guaranteed): What changed in October 2025 and what the new badge means.
+## US guides
+- [LSA to Google Ads migration](https://www.lumework.studio/lsa-migration): The phases, what carries over, what does not, and the checklist to finish before your 14-day notice.
+- [Google Guaranteed to Google Verified](https://www.lumework.studio/google-guaranteed): What changed in October 2025 and what the new badge means.
 - [AI receptionist](https://www.lumework.studio/ai-receptionist): Why missed calls cost more than one job, and what a 24/7 AI receptionist does.
-- [Google Ads for foundation repair](https://www.lumework.studio/foundation-repair-google-ads) · [Foundation repair websites](https://www.lumework.studio/foundation-repair-websites)
 
-## Key facts we cite
+## South Africa
+- [Lumework South Africa](https://www.lumework.studio/za): Lumework builds websites you see before you pay, and books B2B sales calls with the companies you want to sell to. For businesses across South Africa.
+- [Website Design South Africa](https://www.lumework.studio/za/website): Website design for South African businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
+- [B2B Lead Generation South Africa](https://www.lumework.studio/za/leads): B2B lead generation for South African companies. We find the companies that buy what you sell, email the decision maker, follow up and send you the replies that want a call.
+- [Website Design Gauteng](https://www.lumework.studio/za/website/gauteng): Website design for Gauteng businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
+- [B2B Lead Generation Gauteng](https://www.lumework.studio/za/leads/gauteng): B2B lead generation in Gauteng. We find the companies that buy what you sell, email the decision maker, follow up and send you the replies that want a call.
+- [Website Design Cape Town](https://www.lumework.studio/za/website/cape-town): Website design for Cape Town businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
+- [B2B Lead Generation Cape Town](https://www.lumework.studio/za/leads/cape-town): B2B lead generation in Cape Town. We find the companies that buy what you sell, email the decision maker, follow up and send you the replies that want a call.
+- [Website Design KZN](https://www.lumework.studio/za/website/kzn): Website design for KZN businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
+- [B2B Lead Generation KZN](https://www.lumework.studio/za/leads/kzn): B2B lead generation in KZN. We find the companies that buy what you sell, email the decision maker, follow up and send you the replies that want a call.
+- [Solar Installer Marketing South Africa](https://www.lumework.studio/za/for/solar-installers): Websites and Google Ads for South African solar installers. Get quote requests from homeowners and businesses who are ready to install. See a free homepage mockup first.
+- [Security Company Marketing South Africa](https://www.lumework.studio/za/for/security-companies): Websites and Google Ads for South African security companies: armed response, guarding, CCTV and access control. More enquiries from homes, estates and businesses in your area.
+- [Building Contractor Marketing South Africa](https://www.lumework.studio/za/for/building-contractors): Websites and Google Ads for South African builders and building contractors. Show your projects, get found on Google and get more quote requests for building and renovation work.
+- [Plumber Marketing South Africa](https://www.lumework.studio/za/for/plumbers): Websites and Google Ads for South African plumbers. Get more calls for burst pipes, geysers, leaks and blocked drains from people searching in your area right now.
+- [Lead Generation for Cleaning Companies South Africa](https://www.lumework.studio/za/for/commercial-cleaning): B2B lead generation for South African commercial cleaning companies. We reach the facilities, property and office managers who sign cleaning contracts and send you the ones who want to talk.
+- [Lead Generation for IT Companies & MSPs South Africa](https://www.lumework.studio/za/for/it-support): B2B lead generation for South African IT support companies and managed service providers. We reach business owners and operations heads who are ready to change IT provider.
+- [Lead Generation for Recruitment & Staffing Agencies South Africa](https://www.lumework.studio/za/for/staffing-agencies): B2B lead generation for South African recruitment and staffing agencies. We reach HR managers and hiring managers who use agencies and send you the ones who want to talk.
+- [Lead Generation for Accounting Firms South Africa](https://www.lumework.studio/za/for/accounting-firms): B2B lead generation for South African accounting and bookkeeping firms. We reach business owners who need monthly accounting, payroll and tax, and send you the ones who want to talk.
+- [Privacy Policy](https://www.lumework.studio/za/privacy): What personal information Lumework collects when you ask for a free mockup or a quote, why, how long we keep it, and how to have it removed. POPIA.
+- [Terms and Conditions](https://www.lumework.studio/za/terms): The terms that apply when you use the Lumework website or engage Lumework for a website or B2B lead generation in South Africa.
+
+## Key facts
 - Google replaced Google Guaranteed with Google Verified on October 20, 2025 and ended the money-back guarantee.
-- Local Services Ads are migrating into Google Ads as Performance Max with a pay-per-lead goal. Phase 1 (Aug 2026) names plumbing, HVAC, electrical, appliance repair, house cleaning, lawn care, roofing, pest control and moving; service-area businesses late 2026; everything else 2027. Lead history carries over; performance reports do not.
-- Google Search ads cost per lead (LocaliQ 2025): roofing & gutters $228.15; AC $127.74; heating $129.02; plumbing $129.02; general contractors $165.67; all home services $90.92.
-- Average job: foundation repair ~$5,179 (This Old House 2026); roof replacement ~$9,608, HVAC system ~$7,500, plumbing job ~$341, pest control visit ~$172 (Angi 2026).
-- 71% of MSPs say winning new customers is their top challenge (Kaseya State of the MSP 2026).
-- Average B2B new-customer win rate 19% (Ebsta × Pavilion 2025).
+- Local Services Ads are moving into Google Ads as Performance Max with a pay-per-lead goal, from August 2026 for the first wave of US categories. Lead history carries over; performance reports do not. Local Services Ads are not available in South Africa.
+- Google Search ads cost per lead (LocaliQ 2025): roofing and gutters $228.15; plumbing $129.02; general contractors $165.67; all home services $90.92.
+- Average B2B new-customer win rate: 19% (Ebsta × Pavilion 2025).
+- B2B outreach timeline: new sending domains are warmed up first (2 to 3 weeks in the US; South African clients get 4 weeks of set-up and warm-up), first replies usually in weeks 5 to 7 in South Africa.
+- Clients own their website, domain, Google Ads account and Business Profile. Ad spend is paid to Google directly.
+- South African outreach follows POPIA direct-marketing practice: business contacts only, opt-out in every email, opt-outs honoured within 48 hours.

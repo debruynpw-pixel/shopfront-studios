@@ -51,27 +51,37 @@
     },
     {
       "source": "/lp-a-48hour",
-      "destination": "/",
+      "destination": "/za/website",
       "permanent": true
     },
     {
       "source": "/lp-b-guarantee",
-      "destination": "/",
+      "destination": "/za/website",
       "permanent": true
     },
     {
       "source": "/lp-c-teardown",
-      "destination": "/",
+      "destination": "/za/website",
       "permanent": true
     },
     {
       "source": "/lp-webdesign-cpt",
-      "destination": "/",
+      "destination": "/za/website/cape-town",
       "permanent": true
     },
     {
       "source": "/free-audit",
       "destination": "/audit",
+      "permanent": true
+    },
+    {
+      "source": "/za/for",
+      "destination": "/za#industries",
+      "permanent": false
+    },
+    {
+      "source": "/za/index",
+      "destination": "/za",
       "permanent": true
     }
   ],
