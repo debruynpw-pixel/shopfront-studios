@@ -60,6 +60,7 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - [Nevada Digital Marketing Agency: Las Vegas & Reno](https://www.lumework.studio/marketing/nevada): Websites, Google Ads and AI call answering for Las Vegas and Reno AC, plumbing and roofing companies, with your NSCB license number on every ad.
 - [Web Design & Marketing Agency in Utah](https://www.lumework.studio/marketing/utah): Websites, Google Ads and B2B lead generation for Utah HVAC, plumbing and roofing companies in Salt Lake City, Provo and St. George. Free written audit.
 - [Website Design & Marketing Agency in Oklahoma](https://www.lumework.studio/marketing/oklahoma): Websites, Google Ads and lead generation for Oklahoma roofers, HVAC and plumbers in OKC and Tulsa, with CIB registration numbers on every roofing ad.
+- [Web Design & Marketing Agency in Dallas-Fort Worth, TX](https://www.lumework.studio/marketing/texas/dallas-fort-worth): Websites, Google Ads and local SEO for Dallas-Fort Worth service businesses, from Frisco and Plano to Fort Worth, with Census data by county. Free written audit.
 - [Marketing Agency for US Businesses by State](https://www.lumework.studio/marketing): Websites, Google Ads and B2B lead generation for businesses in 25 US states, with what drives demand and the ad rules in each. Free audit.
 - [Google Ads Not Working? 5 Checks Before You Quit](https://www.lumework.studio/guides/google-ads-not-working): Paying for Google Ads but the phone stays quiet? Five checks in order: tracking, location, search terms, landing page and who answers. Plus an example.
 - [Google Ads Calls From Outside Your Area? Fix It](https://www.lumework.studio/guides/google-ads-calls-outside-service-area): Getting Google Ads calls from towns you don't serve? Change one location setting, block other city names and tighten your LSA service area. Step by step.
@@ -213,6 +214,9 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - [Nevada](https://www.lumework.studio/marketing/nevada): Websites, Google Ads and AI call answering for Las Vegas and Reno AC, plumbing and roofing companies, with your NSCB license number on every ad.
 - [Utah](https://www.lumework.studio/marketing/utah): Websites, Google Ads and B2B lead generation for Utah HVAC, plumbing and roofing companies in Salt Lake City, Provo and St. George. Free written audit.
 - [Oklahoma](https://www.lumework.studio/marketing/oklahoma): Websites, Google Ads and lead generation for Oklahoma roofers, HVAC and plumbers in OKC and Tulsa, with CIB registration numbers on every roofing ad.
+
+## US metros and suburbs
+- [Dallas-Fort Worth](https://www.lumework.studio/marketing/texas/dallas-fort-worth): Websites, Google Ads and local SEO for Dallas-Fort Worth service businesses, from Frisco and Plano to Fort Worth, with Census data by county. Free written audit.
 
 ## US guides (answers to owner questions)
 - [Paying for Google Ads but getting no calls?](https://www.lumework.studio/guides/google-ads-not-working): When Google Ads gets clicks but no calls, the cause is usually one of five things: conversions that count clicks instead of calls, ads shown outside your area, junk search terms, a weak landing page, or calls nobody answers. WordStream's 2025 study of 15,666 accounts found the average account wastes $1,127.54 a month. Check tracking first, then location, search terms, the page and the phone.
