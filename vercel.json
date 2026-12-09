@@ -40,7 +40,7 @@
       "permanent": true
     },
     {
-      "source": "/for/:old(attorneys|auto-repair|dentists|electricians|gyms|index|optometrists|restaurants|salons|tyre-shops|vets|_TEMPLATE-NICHE)",
+      "source": "/for/:old(attorneys|auto-repair|dentists|gyms|index|optometrists|salons|tyre-shops|vets|_TEMPLATE-NICHE)",
       "destination": "/",
       "permanent": true
     },
