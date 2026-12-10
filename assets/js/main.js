@@ -8,20 +8,22 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-  /* ---------- tracking: Google Ads only on the real domain.
+  /* ---------- tracking: one gtag loader, two configs (GA4 + Google Ads), only on the real domain.
      South Africa (POPIA): loads only after the visitor presses OK. United States: loads unless the visitor presses "No thanks". ---------- */
   const LIVE_HOSTS = ['lumework.studio', 'www.lumework.studio'];
   const US = document.body.dataset.country === 'us';
-  const AW = 'AW-18351834383';
+  const AW = 'AW-18351834383', GA4 = 'G-DB6QSNHC4B';
   const CONV = US ? { quote: [AW + '/ileWCJXgntccEI-K665E', 25], wa: [AW + '/hizCCN_ch9ccEI-K665E', 10] } : { quote: [AW + '/ileWCJXgntccEI-K665E', 100], wa: [AW + '/hizCCN_ch9ccEI-K665E', 50] };
   const live = LIVE_HOSTS.includes(location.hostname);
   let tagOn = false;
   const loadTag = () => {
     if (tagOn || !live) return; tagOn = true;
-    const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW; document.head.appendChild(s);
+    const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4; document.head.appendChild(s);
     window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
-    gtag('js', new Date()); gtag('config', AW);
+    gtag('js', new Date()); gtag('config', GA4); gtag('config', AW);
   };
+  /* GA4 events: only sent when the tag is on (same consent rules as above) */
+  window.lwEv = (name, params) => { if (tagOn && window.gtag) gtag('event', name, Object.assign({ site_country: US ? 'us' : 'za' }, params || {})); };
   window.lwConv = (type, cb) => {
     const c = CONV[type];
     if (!tagOn || !window.gtag || !c) { cb && cb(); return; }
@@ -37,7 +39,15 @@
     localStorage.setItem('lw-ck', b.dataset.ck); ck.hidden = true;
     if (b.dataset.ck === 'yes') loadTag();
   });
-  document.addEventListener('click', e => { if (e.target.closest('a[href*="wa.me"]') && !e.target.closest('.qd')) window.lwConv('wa'); });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]'); if (!a) return;
+    const href = a.getAttribute('href') || '', where = a.closest('header, .mcta, footer, .qd, .menu') ? (a.closest('header, .menu') ? 'header' : a.closest('footer') ? 'footer' : a.closest('.qd') ? 'form' : 'bar') : 'page';
+    if (href.startsWith('tel:')) window.lwEv('call_click', { link_url: href, link_location: where });
+    else if (/wa\.me|api\.whatsapp\.com|whatsapp:/.test(href)) {
+      window.lwEv('whatsapp_click', { link_location: where });
+      if (!a.closest('.qd')) window.lwConv('wa');
+    }
+  });
 
   /* ---------- year, menu (own close X inside the overlay) ---------- */
   $$('[data-year]').forEach(e => (e.textContent = new Date().getFullYear()));

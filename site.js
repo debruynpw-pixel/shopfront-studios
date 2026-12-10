@@ -5,7 +5,8 @@ const LW = {
   EMAIL:         'pieter@trylumework.com',
   FORM_ENDPOINT: 'https://formsubmit.co/ajax/pieter@trylumework.com',
   CAL_URL:       '',   // TODO: Calendly link, e.g. https://calendly.com/lumework/15min  (empty = "Book a call" buttons stay hidden)
-  GA4_ID:        '',   // TODO: GA4 measurement ID, e.g. G-XXXXXXXXXX
+  GA4_ID:        'G-DB6QSNHC4B',   // GA4 property lumework.studio, stream 'Lumework website'
+  ADS_ID:        'AW-18351834383', // Google Ads tag (same account as the main site)
   CLARITY_ID:    '',   // TODO: Microsoft Clarity project ID
   ADS_SEND_TO:   ''    // TODO: Google Ads conversion, e.g. AW-123456789/AbCdEfGh
 };
@@ -63,8 +64,10 @@ const store = {
 
 /* ── analytics: loads only after cookie consent ── */
 function loadAnalytics(){
-  if (window.__lwAnalytics) return; window.__lwAnalytics = true;
-  const tagId = LW.GA4_ID || (LW.ADS_SEND_TO && LW.ADS_SEND_TO.split('/')[0]);
+  if (window.__lwAnalytics) return;
+  if (!['lumework.studio', 'www.lumework.studio'].includes(location.hostname)) return; // never from previews / localhost
+  window.__lwAnalytics = true;
+  const tagId = LW.GA4_ID || LW.ADS_ID || (LW.ADS_SEND_TO && LW.ADS_SEND_TO.split('/')[0]);
   if (tagId){
     const s = document.createElement('script');
     s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${tagId}`;
@@ -73,7 +76,8 @@ function loadAnalytics(){
     window.gtag = function(){ dataLayer.push(arguments); };
     gtag('js', new Date());
     if (LW.GA4_ID) gtag('config', LW.GA4_ID);
-    if (LW.ADS_SEND_TO) gtag('config', LW.ADS_SEND_TO.split('/')[0]);
+    const adsId = LW.ADS_ID || (LW.ADS_SEND_TO && LW.ADS_SEND_TO.split('/')[0]);
+    if (adsId) gtag('config', adsId);
   }
   if (LW.CLARITY_ID){
     (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -82,6 +86,15 @@ function loadAnalytics(){
   }
 }
 function track(name, params){ if (window.gtag) gtag('event', name, params || {}); }
+
+/* ── GA4 click events: call_click (tel: links), whatsapp_click (WhatsApp links) ── */
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  const href = a.getAttribute('href') || '';
+  const where = a.closest('header, nav') ? 'header' : a.closest('footer') ? 'footer' : a.closest('form') ? 'form' : 'page';
+  if (href.startsWith('tel:')) track('call_click', { link_url: href, link_location: where, site_country: 'us' });
+  else if (/wa\.me|api\.whatsapp\.com|whatsapp:/.test(href)) track('whatsapp_click', { link_location: where, site_country: 'us' });
+});
 
 /* ── cookie banner (injected, so every page gets the same one) ── */
 (function cookie(){

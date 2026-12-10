@@ -34,6 +34,7 @@
   const TITLES = JSON.parse(dlg.dataset.titles), MSG = JSON.parse(dlg.dataset.msg), BOOK = JSON.parse(dlg.dataset.book || '{}');
   const BASE = document.body.dataset.base || '';
   let flow = 'website', step = 0, last = 0;
+  const leadVal = () => (document.body.dataset.country === 'us' ? { value: 25, currency: 'USD' } : { value: 100, currency: 'ZAR' });
 
   const F = () => forms[flow];
   const steps = () => [...F().querySelectorAll('.qs')];
@@ -211,6 +212,7 @@
       m.book ? sessionStorage.setItem('lw-book', JSON.stringify(m.book)) : sessionStorage.removeItem('lw-book');
       const btn = form.querySelector('[data-next]'); btn.classList.add('loading');
       window.open(url, '_blank', 'noopener');
+      window.lwEv?.('generate_lead', Object.assign({ form_name: 'quote_4step', lead_type: flow, method: 'whatsapp' }, leadVal()));
       window.lwConv('quote', () => { location.href = BASE + '/thank-you?o=' + flow; });
     });
     form.querySelector('[data-mail]')?.addEventListener('click', () => {
@@ -218,6 +220,7 @@
       const d = guard(form); if (!d) return;
       const m = message(form, d);
       m.book ? sessionStorage.setItem('lw-book', JSON.stringify(m.book)) : sessionStorage.removeItem('lw-book');
+      window.lwEv?.('generate_lead', Object.assign({ form_name: 'quote_4step', lead_type: flow, method: 'email' }, leadVal()));
       location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(flow === 'website' ? 'Free audit request' : 'Free audit request (B2B)')}&body=${encodeURIComponent(m.text)}`;
       window.lwConv('quote', () => { setTimeout(() => { location.href = BASE + '/thank-you?o=' + flow; }, 600); });
     });
