@@ -574,3 +574,38 @@ a.card.gcard:hover{transform:translateY(-4px);box-shadow:var(--sh-l)}
 .art-body{min-width:0}
 @media (max-width:640px){.mk{display:inline;white-space:normal;background:var(--lime);border-radius:.3em;padding:0 .12em;margin:0 -.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}.mk::before{display:none}.dark .mk{background:var(--pink)}}
 @media (max-width:640px){.art-body .tw table{min-width:600px}.art-body .tw{-webkit-overflow-scrolling:touch}.art-body th,.art-body td{padding:10px 12px;font-size:15px}}
+
+/* metro + suburb pages (_build/seo-metros.cjs) */
+.tbl-h{font-size:clamp(20px,2.4vw,26px);font-weight:600;margin:40px 0 4px}
+.tbl-note{font-size:14px;color:var(--ink-soft);margin-top:10px;max-width:820px}
+.tbl td{font-variant-numeric:tabular-nums}
+.sub-cards .card{display:flex;flex-direction:column;gap:10px}
+.sub-card p{margin:0}
+.sub-card .sub-z{font-size:15px;color:var(--ink-soft)}
+.places.sm span{font-size:14px;padding:5px 12px}
+.go-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;margin-top:auto}
+.go-link svg{width:18px;height:18px}
+.also{margin-top:36px;max-width:980px}
+.also h3{font-size:clamp(20px,2.4vw,26px);margin-bottom:12px}
+.also-more{margin-top:18px;font-weight:500}
+@media (max-width:640px){#numbers .tbl{min-width:520px}#numbers .tbl th,#numbers .tbl td{padding:10px 10px;font-size:15px}}
+
+/* SA region pages (_build/za-regions.cjs), Stage 1 11 Dec 2026 */
+.reg-note{font-size:14px;color:var(--ink-soft);margin-top:16px;max-width:820px}
+.dark .reg-note{color:#C9D6E4}
+.reg-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.reg-proof img{width:100%;height:auto;border-radius:14px;margin-bottom:14px;display:block}
+.reg-proof a{font-weight:600;display:inline-block;margin-top:10px}
+.reg-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.reg-shot img{width:100%;height:auto;border-radius:22px;box-shadow:0 10px 30px rgba(20,32,43,.14);display:block}
+.reg-shot figcaption{margin-top:10px;display:flex;flex-direction:column;font-size:15px}
+.reg-shot figcaption span{color:var(--ink-soft);font-size:14px}
+.reg-tag{position:static;display:inline-block;margin:0 0 18px;background:#fff}
+.tl li em+p{margin-top:12px}
+.tbl-wrap{overflow-x:auto}
+.tbl tbody th{font-weight:600}
+.pc ul.ticks{margin-top:14px}
+.reg-others{padding-top:0}
+.reg-others p{font-size:15px;text-align:center}
+@media (max-width:900px){.reg-proof{grid-template-columns:1fr}.reg-shots{grid-template-columns:repeat(3,minmax(140px,1fr));overflow-x:auto}}
+@media (max-width:600px){.reg-shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.reg-shot{flex:0 0 62%;scroll-snap-align:start}}

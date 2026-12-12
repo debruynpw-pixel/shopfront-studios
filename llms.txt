@@ -170,7 +170,6 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - [Spa Gift Card Season and the January Slump: A Plan](https://www.lumework.studio/guides/spa-gift-cards-january-slump): Gift cards bring cash in December, then redemptions fill January with no new money. A plan for spa gift card sales, the 5-year rule and slow months.
 - [Booking App New-Client Fees vs Your Own Booking Link](https://www.lumework.studio/guides/booking-app-new-client-fees): StyleSeat, Booksy and Vagaro can take 20% to 30% of a new client's first visit. When each fee applies and how your own booking link avoids it.
 - [Marketing Guides for Small Business Owners](https://www.lumework.studio/guides): Plain answers on websites, Google Ads, Local Services Ads, lead generation and agencies, written from the problems US business owners bring us.
-- [Foundation repair](https://www.lumework.studio/for/foundation-repair): Google Ads, Local Services and an AI receptionist for foundation and waterproofing contractors.
 
 ## US guides
 - [LSA to Google Ads migration](https://www.lumework.studio/lsa-migration): The phases, what carries over, what does not, and the checklist to finish before your 14-day notice.
@@ -328,12 +327,12 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - [Lumework South Africa](https://www.lumework.studio/za): Lumework builds websites you see before you pay, and books B2B sales calls with the companies you want to sell to. For businesses across South Africa.
 - [Website Design South Africa](https://www.lumework.studio/za/website): Website design for South African businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
 - [B2B Lead Generation South Africa](https://www.lumework.studio/za/leads): B2B lead generation for South African companies. We find the companies that buy what you sell, email the decision maker and send you the replies that want a call.
-- [Website Design Gauteng](https://www.lumework.studio/za/website/gauteng): Website design for Gauteng businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
-- [B2B Lead Generation Gauteng](https://www.lumework.studio/za/leads/gauteng): B2B lead generation in Gauteng. We find the companies that buy what you sell, email the decision maker and send you the replies that want a call.
-- [Website Design Cape Town](https://www.lumework.studio/za/website/cape-town): Website design for Cape Town businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
-- [B2B Lead Generation Cape Town](https://www.lumework.studio/za/leads/cape-town): B2B lead generation in Cape Town. We find the companies that buy what you sell, email the decision maker and send you the replies that want a call.
-- [Website Design KZN](https://www.lumework.studio/za/website/kzn): Website design for KZN businesses. See a free homepage mockup before you pay, then go live two weeks after our first call. Fixed written quote.
-- [B2B Lead Generation KZN](https://www.lumework.studio/za/leads/kzn): B2B lead generation in KZN. We find the companies that buy what you sell, email the decision maker and send you the replies that want a call.
+- [Website Design Johannesburg & Pretoria (Gauteng)](https://www.lumework.studio/za/website/gauteng): Website design for Johannesburg, Pretoria and Gauteng businesses. We have built for Roodepoort and Pretoria firms. See your homepage free before you pay.
+- [B2B Lead Generation Johannesburg & Gauteng](https://www.lumework.studio/za/leads/gauteng): B2B lead generation for companies selling into Johannesburg, Pretoria and Ekurhuleni. We find the buyers, email the decision maker and send you the replies.
+- [Website Design Cape Town](https://www.lumework.studio/za/website/cape-town): Website design for Cape Town, Durbanville, Stellenbosch and Winelands businesses. We design your homepage free first, then quote. Built over WhatsApp.
+- [B2B Lead Generation Cape Town & Winelands](https://www.lumework.studio/za/leads/cape-town): B2B lead generation for companies selling to Cape Town and Winelands businesses. Checked lists, plain emails, follow-ups, and the replies on your WhatsApp.
+- [Website Design Durban & KZN](https://www.lumework.studio/za/website/kzn): Website design for Durban, Umhlanga, Ballito and Pietermaritzburg businesses. Free homepage mockup, a site in your name, and a fixed written quote.
+- [B2B Lead Generation Durban & KZN](https://www.lumework.studio/za/leads/kzn): B2B lead generation for companies selling into Durban, Pinetown, Pietermaritzburg and Richards Bay. POPIA-minded outreach with replies sent to your WhatsApp.
 - [Solar Installer Marketing SA](https://www.lumework.studio/za/for/solar-installers): Websites and Google Ads for South African solar installers. Get quote requests from homeowners and businesses who are ready to install. See a free homepage mockup first.
 - [Security Company Marketing SA](https://www.lumework.studio/za/for/security-companies): Websites and Google Ads for South African security companies: armed response, guarding and CCTV. More enquiries from homes, estates and businesses.
 - [Builder Marketing South Africa](https://www.lumework.studio/za/for/building-contractors): Websites and Google Ads for South African builders and building contractors. Show your projects, get found on Google and get more quote requests.
@@ -342,8 +341,8 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - [Lead Generation for IT Companies & MSPs South Africa](https://www.lumework.studio/za/for/it-support): B2B lead generation for South African IT support companies and managed service providers. We reach the owners who choose an IT provider.
 - [Lead Generation for Recruitment Agencies SA](https://www.lumework.studio/za/for/staffing-agencies): B2B lead generation for South African recruitment and staffing agencies. We reach HR managers and hiring managers who use agencies and send you the ones who want to talk.
 - [Lead Generation for Accounting Firms South Africa](https://www.lumework.studio/za/for/accounting-firms): B2B lead generation for South African accounting and bookkeeping firms. We reach business owners who need monthly accounting and send you the ones ready to talk.
-- [Privacy Policy](https://www.lumework.studio/za/privacy): What personal information Lumework collects when you ask for a free mockup or a quote, why, how long we keep it, and how to have it removed. POPIA.
-- [Terms and Conditions](https://www.lumework.studio/za/terms): The terms that apply when you use the Lumework website or engage Lumework for a website or B2B lead generation in South Africa.
+- [Privacy Policy South Africa (POPIA)](https://www.lumework.studio/za/privacy): What personal information Lumework collects when you ask for a free mockup or a quote, why, how long we keep it, and how to have it removed. POPIA.
+- [Terms and Conditions South Africa](https://www.lumework.studio/za/terms): The terms that apply when you use the Lumework website or engage Lumework for a website or B2B lead generation in South Africa.
 
 ## Key facts
 - Google replaced Google Guaranteed with Google Verified on October 20, 2025 and ended the money-back guarantee.
@@ -351,5 +350,5 @@ Prices are not published. US: free written audit within 24 hours on a working da
 - Google Search ads cost per lead (LocaliQ 2025): roofing and gutters $228.15; plumbing $129.02; general contractors $165.67; all home services $90.92.
 - Average B2B new-customer win rate: 19% (Ebsta × Pavilion 2025).
 - B2B outreach timeline: new sending domains are warmed up first (2 to 3 weeks in the US; South African clients get 4 weeks of set-up and warm-up), first replies usually in weeks 5 to 7 in South Africa.
-- Clients own their website, domain, Google Ads account and Business Profile. Ad spend is paid to Google directly.
+- Client owns their domain, site, Google Ads, and Google Business Profile, all in their name. Ad spend is paid to Google directly.
 - South African outreach follows POPIA direct-marketing practice: business contacts only, opt-out in every email, opt-outs honoured within 48 hours.

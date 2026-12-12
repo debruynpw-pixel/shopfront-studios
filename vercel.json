@@ -75,6 +75,21 @@
       "permanent": true
     },
     {
+      "source": "/for/foundation-repair",
+      "destination": "/for/general-contractors",
+      "permanent": true
+    },
+    {
+      "source": "/foundation-repair-google-ads",
+      "destination": "/services/google-ads-management",
+      "permanent": true
+    },
+    {
+      "source": "/foundation-repair-websites",
+      "destination": "/services/web-design",
+      "permanent": true
+    },
+    {
       "source": "/za/for",
       "destination": "/za#industries",
       "permanent": false
