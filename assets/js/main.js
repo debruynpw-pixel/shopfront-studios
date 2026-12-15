@@ -143,7 +143,7 @@
       tl.from($$('.frame, .rc', media), { y: 80, opacity: 0, scale: .92, duration: 1.4, stagger: .14 }, .35)
         .from($$('.sticker', media), { scale: 0, rotate: -90, duration: 1, ease: 'back.out(1.8)' }, 1)
         .from($$('.drop-pin', media), { y: -260, opacity: 0, duration: 1, ease: 'bounce.out' }, .9);
-      $$('[data-depth]', media).forEach(el => gsap.to(el, { y: -60 * +el.dataset.depth, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } }));
+      $$('[data-depth]', media).forEach(el => gsap.fromTo(el, { y: 0 }, { y: -60 * +el.dataset.depth, ease: 'none', immediateRender: false, scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } }));
       if (fine) hero.addEventListener('pointermove', e => {
         const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
         $$('[data-depth]', media).forEach(el => gsap.to(el, { x: x * 30 * +el.dataset.depth, rotateY: x * 5, rotateX: -y * 5, transformPerspective: 1200, duration: 1.2, ease: 'power3.out', overwrite: 'auto' }));
