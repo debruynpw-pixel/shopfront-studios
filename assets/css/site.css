@@ -620,7 +620,8 @@ a.card.gcard:hover{transform:translateY(-4px);box-shadow:var(--sh-l)}
 .lic-tbl{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed}
 .lic-tbl caption{text-align:left;padding:14px 16px 0;font-size:14px;color:var(--ink-soft)}
 .lic-tbl th,.lic-tbl td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--sky-2);overflow-wrap:anywhere}
-.lic-tbl thead th{background:var(--sky-3);font-weight:600;font-size:14px;position:sticky;top:var(--hdr,0)}
+.lic-tbl thead th{background:var(--sky-3);font-weight:600;font-size:14px;position:sticky;top:var(--hdr,0);z-index:2;transition:top .45s cubic-bezier(.6,0,.2,1)}
+html:has(.hdr.hide) .lic-tbl thead th{top:0}
 .lic-tbl thead th:first-child{width:17%}.lic-tbl thead th:nth-child(6){width:15%}.lic-tbl thead th:nth-child(7){width:12%}
 .lic-tbl tbody th b{display:block;font-size:16px}
 .lic-tbl tbody th b a{color:var(--ink)}
@@ -635,6 +636,15 @@ a.card.gcard:hover{transform:translateY(-4px);box-shadow:var(--sh-l)}
 .v-no{background:#FFD0DF;color:var(--ink)}
 .v-nc{background:#fff;color:var(--ink-soft);box-shadow:inset 0 0 0 1px #B9C7D2}
 .lic-link{font-weight:600}
+/* Stage 2b: outside sources on /for pages (inline cite links + Sources list) */
+a.cite{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:rgba(20,32,43,.45)}
+a.cite:hover{text-decoration-color:var(--pink)}
+.src-list{list-style:none;counter-reset:src;margin:0;padding:0;display:grid;gap:12px;max-width:860px}
+.src-list li{counter-increment:src;position:relative;background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px 16px 58px}
+.src-list li::before{content:counter(src);position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--lime);color:var(--ink);font-weight:600;font-size:14px;display:grid;place-items:center}
+.src-list a{display:block;color:var(--ink);font-weight:500;overflow-wrap:anywhere}
+.src-list a b{font-weight:600}
+.src-list span{display:block;font-size:15px;color:var(--ink-soft);margin-top:4px}
 @media (max-width:900px){
   .lic-wrap{background:none;box-shadow:none;border-radius:0}
   .lic-tbl,.lic-tbl tbody,.lic-tbl tr,.lic-tbl th,.lic-tbl td{display:block;width:auto}
