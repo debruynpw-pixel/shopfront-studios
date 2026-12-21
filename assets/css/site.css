@@ -660,7 +660,7 @@ a.cite:hover{text-decoration-color:var(--pink)}
 .art-body .ct-wrap{border:1px solid var(--sky-2);border-radius:var(--r);overflow:hidden;margin:18px 0 8px;background:#fff;min-width:0}
 .art-body .ct{width:100%;border-collapse:collapse;font-size:16px;margin:0}
 .art-body .ct caption{caption-side:top;text-align:left;padding:12px 14px;font-size:14px;line-height:1.45;color:var(--ink-soft);background:var(--sky-3)}
-.art-body .ct th,.art-body .ct td{overflow-wrap:anywhere;padding:12px 14px}
+.art-body .ct th,.art-body .ct td{overflow-wrap:break-word;padding:12px 14px}
 .art-body .ct tbody th{font-weight:600;color:var(--ink)}
 .art-body .ct td b{white-space:nowrap}
 .art-body .tbl-src{font-size:15px;margin-top:6px}
@@ -671,6 +671,6 @@ a.cite:hover{text-decoration-color:var(--pink)}
 .art-body .ct tr{padding:14px 16px;border-bottom:1px solid var(--sky-2)}
 .art-body .ct tr:last-child{border-bottom:0}
 .art-body .ct tbody th{padding:0 0 6px;border:0;font-size:17px;background:none}
-.art-body .ct td{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:10px;padding:5px 0;border:0;font-size:16px}
-.art-body .ct td::before{content:attr(data-l);font-weight:600;color:var(--ink);font-size:14px}
+.art-body .ct td{position:relative;padding:5px 0 5px 40%;border:0;font-size:16px;min-height:30px}
+.art-body .ct td::before{content:attr(data-l);position:absolute;left:0;top:7px;width:36%;font-weight:600;color:var(--ink);font-size:14px;line-height:1.3}
 }
